@@ -1,0 +1,4 @@
+Set Number,Transactions,Live Nodes
+1,A->B:2;C->D:3;E->F:1,1|2|3|4|5
+2,G->H:4;I->J:5,1|2|3
+3,A->J:2;D->E:3;B->C:1,2|3|4|5

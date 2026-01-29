@@ -1,0 +1,2 @@
+# This project requires no external dependencies.
+# It runs on standard Python 3.8+.
